@@ -1,0 +1,370 @@
+
+.category-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(50, 50, 93, 0.06)
+}
+
+.category-card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+
+/* product card */
+.product-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 6px 18px rgba(50, 50, 93, 0.06);
+    height: 100%;
+}
+
+.product-card img {
+    height: 350px;
+    border-radius: 10px;
+    width: 400px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.product-card:hover img{
+       transform: scale(1.1);
+}
+.product-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Image styling */
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.07);
+}
+
+/* Title */
+.product-card h6 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Excerpt small text */
+.product-card p {
+  color: #777;
+}
+
+/* Buttons */
+.product-card .btn {
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.product-card .btn:hover {
+  transform: scale(1.05);
+}
+
+
+.review-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(50, 50, 93, 0.05)
+}
+/* Main Image */
+.product-detail img {
+  border-radius: 15px;
+  transition: 0.4s ease;
+}
+
+.product-detail img:hover {
+  transform: scale(1.05);
+}
+
+/* Title */
+.product-detail h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Price */
+.product-detail h4 {
+  font-weight: 600;
+}
+
+/* Rating */
+.product-detail .rating {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+/* Description text */
+.product-detail p {
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Buttons */
+.product-detail .btn {
+  border-radius: 10px;
+  padding: 10px 18px;
+  transition: 0.25s ease;
+}
+
+.product-detail .btn:hover {
+  transform: scale(1.05);
+}
+
+/* Layout improvement for spacing */
+.product-detail {
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .product-detail img {
+    margin-bottom: 20px;
+  }
+}
+/*bos ke*/
+  .container12 {
+        width: 950px;
+        align-content: center;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        padding: 40px;
+        display: flex;
+        gap: 50px;
+      }
+
+      .left img {
+        width: 380px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .right h1 {
+        font-size: 32px;
+        margin-bottom: 10px;
+      }
+
+      .price {
+        margin: 10px 0 20px;
+      }
+
+      .price .old {
+        text-decoration: line-through;
+        color: #e30404;
+        margin-right: 10px;
+      }
+
+      .price .new {
+        font-size: 28px;
+        color: #28a745;
+        font-weight: bold;
+      }
+
+      .label {
+        margin-bottom: 8px;
+        font-weight: bold;
+        font-size: 17px;
+      }
+
+      .size-options button {
+        padding: 10px 20px;
+        border: 1px solid #ddd;
+        background: #fafafa;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-right: 10px;
+      }
+
+      .size-options button:hover {
+        background: #eaeaea;
+      }
+
+      .qty-box {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .qty-box button {
+        width: 40px;
+        height: 40px;
+        border: none;
+        background: #e6e6e6;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 20px;
+      }
+
+      .qty-box input {
+        width: 50px;
+        padding: 8px;
+        text-align: center;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+      }
+
+      .add-btn {
+        margin-top: 25px;
+        width: 100%;
+        padding: 16px;
+        background: black;
+        color: white;
+        border: none;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .add-btn:hover {
+        background: #821144;
+      }
+
+      /* Product Source Map Styles */
+.origin-badge .badge {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+}
+
+/* Mini map styling */
+.source-map-container {
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.source-map-container::after {
+    content: '🌿';
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    font-size: 20px;
+    z-index: 1000;
+    background: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Product sourcing info */
+.sourcing-info {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-left: 4px solid #28a745;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.sourcing-info h6 {
+    color: #2c5530;
+    font-weight: 600;
+}
+
+.sourcing-features {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sourcing-features li {
+    padding: 5px 0;
+    display: flex;
+    align-items: center;
+}
+
+.sourcing-features li i {
+    color: #28a745;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    #source-map-container {
+        height: 180px !important;
+        margin-top: 15px;
+    }
+    
+    .sourcing-info .row {
+        flex-direction: column;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container12 {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    width: 300px;
+  }
+   .left img{
+    width: 200px;
+  }
+
+  .container12 .right {
+    margin-top: 20px;
+  }
+
+  .price {
+    justify-content: center;
+  }
+
+  .qty-box {
+    justify-content: center;
+  }
+
+  .d-flex.gap-2 {
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .container12 {
+    padding: 15px;
+    margin-left: 35px;
+    
+  }
+
+  .container12 .right h1 {
+    font-size: 22px;
+  }
+  .left img{
+    width: 200px;
+  }
+
+  .container12 .right p {
+    font-size: 14px;
+  }
+
+  .qty-box button,
+  .qty-box input {
+    width: 32px;
+    height: 32px;
+  }
+}

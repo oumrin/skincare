@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlowSkin❤️</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #fef7f0 0%, #f8f3f0 100%);
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+        min-height: 9000px;
+        scroll-behavior: smooth;
+      }
+
+      .navbar {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(230, 210, 195, 0.3);
+        padding: 0 2rem;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      }
+
+      .nav-container {
+        display: flex !important;
+        justify-content: space-around !important;
+        align-items: center !important;
+        max-width: 1200px;
+        margin: 0 auto;
+        height: 70px;
+        gap: 130px;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2c5530;
+        text-decoration: none;
+        transition: transform 0.3s ease;
+      }
+
+      .logo:hover {
+        transform: scale(1.05);
+      }
+
+      .logo-icon {
+        width: 40px;
+        height: 40px;
+        background: linear-gradient(135deg, #90c695 0%, #7fb069 100%);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 18px;
+      }
+
+      .nav-menu {
+        display: flex;
+        list-style: none;
+        gap: 0.5rem;
+
+        display: flex !important;
+        align-items: center !important;
+        padding-left: 0 !important; /* remove default UL padding */
+        margin: 0 !important;
+      }
+
+      /* .nav-item {
+            position: relative;
+        } */
+
+      .nav-link {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+        color: #2c5530;
+        font-weight: 500;
+        font-size: 16px;
+        padding: 8px 16px;
+        border-radius: 25px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        display: flex !important;
+        align-items: center !important;
+      }
+
+      .nav-link::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #90c695, #7fb069);
+        transition: left 0.3s ease;
+        z-index: -1;
+        border-radius: 25px;
+      }
+
+      .nav-link:hover::before {
+        left: 0;
+      }
+
+      .nav-link:hover {
+        color: white;
+        transform: translateY(-2px);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .search-container {
+        position: relative;
+      }
+
+      .search-box {
+        background: rgba(144, 198, 149, 0.1);
+        border: 2px solid transparent;
+        border-radius: 25px;
+        padding: 10px 40px 10px 20px;
+        width: 250px;
+        font-size: 14px;
+        color: #2c5530;
+        transition: all 0.3s ease;
+      }
+
+      .search-box:focus {
+        outline: none;
+        border-color: #90c695;
+        background: white;
+        width: 300px;
+      }
+
+      .search-box::placeholder {
+        color: #7fb069;
+      }
+
+      .search-btn {
+        position: absolute;
+        right: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: none;
+        border: none;
+        color: #7fb069;
+        font-size: 16px;
+        cursor: pointer;
+        transition: color 0.3s ease;
+      }
+
+      .search-btn:hover {
+        color: #2c5530;
+      }
+
+      .cart-btn,
+      .user-btn {
+        position: relative;
+        background: none;
+        border: none;
+        color: #2c5530;
+        font-size: 20px;
+        padding: 12px;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .cart-btn:hover,
+      .user-btn:hover {
+        background: rgba(144, 198, 149, 0.2);
+        transform: scale(1.1);
+      }
+
+      .cart-badge {
+        position: absolute;
+        top: 6px;
+        right: 6px;
+        background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+        color: white;
+        border-radius: 50%;
+        width: 18px;
+        height: 18px;
+        font-size: 10px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .logo-icon {
+        animation: float 3s ease-in-out infinite;
+      }
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      .container {
+        width: 80%;
+        max-width: 950px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        padding: 40px;
+        display: flex;
+        gap: 50px;
+      }
+
+      .left img {
+        width: 380px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .right h1 {
+        font-size: 32px;
+        margin-bottom: 10px;
+      }
+
+      .price {
+        margin: 10px 0 20px;
+      }
+
+      .price .old {
+        text-decoration: line-through;
+        color: #e30404;
+        margin-right: 10px;
+      }
+
+      .price .new {
+        font-size: 28px;
+        color: #28a745;
+        font-weight: bold;
+      }
+
+      .label {
+        margin-bottom: 8px;
+        font-weight: bold;
+        font-size: 17px;
+      }
+
+      .size-options button {
+        padding: 10px 20px;
+        border: 1px solid #ddd;
+        background: #fafafa;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        margin-right: 10px;
+      }
+
+      .size-options button:hover {
+        background: #eaeaea;
+      }
+
+      .qty-box {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .qty-box button {
+        width: 40px;
+        height: 40px;
+        border: none;
+        background: #e6e6e6;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 20px;
+      }
+
+      .qty-box input {
+        width: 50px;
+        padding: 8px;
+        text-align: center;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+      }
+
+      .add-btn {
+        margin-top: 25px;
+        width: 100%;
+        padding: 16px;
+        background: black;
+        color: white;
+        border: none;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .add-btn:hover {
+        background: #821144;
+      }
+
+      .cart-item {
+        padding: 10px 0;
+      }
+
+      .cart-img {
+        width: 70px;
+        height: 70px;
+        border-radius: 10px;
+        object-fit: cover;
+      }
+
+      .qty-box {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .qty-btn {
+        width: 28px;
+        height: 28px;
+        border: 1px solid #ccc;
+        background: #f4f4f4;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      .qty-input {
+        width: 45px;
+        text-align: center;
+        padding: 3px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      .checkout-btn {
+        background: #f4c542;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-size: 17px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .checkout-btn:hover {
+        background: #e1b637;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">
+          <div class="logo-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          GlowSkin
+        </a>
+
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="fas fa-home"></i>
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="fas fa-info-circle"></i>
+              About
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact.html" class="nav-link">
+              <i class="fas fa-envelope"></i>
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <div class="search-container">
+            <input
+              type="text"
+              class="search-box"
+              placeholder="Search skincare products..."
+            />
+            <button class="search-btn">
+              <i class="fas fa-search"></i>
+            </button>
+          </div>
+
+          <button class="user-btn">
+            <i class="fas fa-user"></i>
+          </button>
+
+          <button class="cart-btn">
+            <i
+              class="fas fa-shopping-bag"
+              data-bs-target="#offcanvas"
+              data-bs-toggle="offcanvas"
+            ></i>
+            <span class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <br /><br /><br />
+    <div class="container">
+      <div class="left">
+        <img src="./img/cream8.png" alt="Glow Serum" />
+      </div>
+
+      <div class="right">
+        <h1>Lancome Cream</h1>
+        <p>Deep hydration , Brightening , Smooth texture</p>
+
+        <div class="price">
+          <span class="old">$25.99</span>
+          <span class="new">$12.99</span>
+        </div>
+
+        <div class="label">Available Sizes</div>
+        <div class="size-options">
+          <button>15ml</button>
+          <button>30ml</button>
+          <button>50ml</button>
+        </div>
+
+        <br />
+
+        <div class="label">Quantity</div>
+        <div class="qty-box">
+          <button>-</button>
+          <input value="0" />
+          <button>+</button>
+        </div>
+
+        <button class="add-btn">Add to Cart</button>
+      </div>
+    </div>
+    <!-- ---------------------------left slide--------------------------- -->
+
+    <!-- <div class="offcanvas offcanvas-end show" data-bs-scroll="true" tabindex="-1"  data-bs-backdrop="false" id="offcanvas" aria-labelledby="offcanvasLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasLabel">
+      <i class="bi bi-cart4"></i> &nbsp; Your Card</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div><hr>
+  <div class="offcanvas-body d-flex justify-content-center" >
+    ------  Cart Items
+       <div id="card-item " >
+            <div class=" ">
+                <i class="bi bi-cart-x fs-4 " style="margin-left: 50px;"></i>
+                <p class="text-center">  Your Card is Empty</p>
+
+            </div>
+       </div>
+  </div>
+  
+</div> -->
+   
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvas">
+      <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title"><i class="bi bi-cart4"></i> Your Cart</h5>
+        <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body">
+       
+        <div class="cart-item d-flex justify-content-between align-items-start">
+         
+          <div class="d-flex gap-3">
+            <img src="./img/cream8.png" class="cart-img" />
+
+            <div>
+              <h6 class="fw-bold mb-1">Caffe Latte</h6>
+              <small class="text-muted">$4.75</small>
+
+              <!-- <div class="qty-box mt-2">
+            <button class="qty-btn">-</button>
+            <input type="text" value="1" class="qty-input">
+            <button class="qty-btn">+</button>
+          </div> -->
+            </div>
+          </div>
+
+        
+          <div class="text-end">
+            <p class="fw-bold">$4.75</p>
+
+            <button class="btn btn-sm btn-outline-danger">
+              <i class="bi bi-trash"></i>
+            </button>
+          </div>
+        </div>
+
+        <hr />
+
+       
+        <div class="d-flex justify-content-between mb-2">
+          <span>Subtotal</span>
+          <span class="fw-bold">$4.75</span>
+        </div>
+
+        <div class="d-flex justify-content-between mb-2">
+          <span>Delivery</span>
+          <span class="fw-bold">$1.50</span>
+        </div>
+
+        <hr />
+
+        <div class="d-flex justify-content-between mb-3">
+          <h5 class="fw-bold">Total</h5>
+          <h5 class="fw-bold">$6.25</h5>
+        </div>
+
+        <button class="checkout-btn w-100">Proceed to Checkout</button>
+      </div>
+    </div>
+  </body>
+  <script src="./sr.html"></script>
+</html>

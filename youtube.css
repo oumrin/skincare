@@ -1,0 +1,293 @@
+/*==product-grit-3==*/
+.product-grit-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 15px;
+    max-width: 1300px;
+    width: 90%;
+    margin: 15px auto;
+}
+
+.product-grit-box {
+    position: relative;
+    height: 210px;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.product-grit-text {
+    position: absolute;
+    left: 14%;
+    top: 50%;
+    transform: translate(-14%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.product-grit-box img {
+    height: 100%;
+    object-fit: cover;
+    object-position: center right;
+    transition: 0.3s ease;
+}
+
+.product-grit-box:hover img {
+    transform: scale(1.1);
+}
+
+.product-grit-box1 {
+    background-color: rgba(15, 15, 92, 0.751);
+}
+
+.product-grit-text span {
+    color: rgb(219, 219, 219);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.product-grit-text a {
+    font-weight: 600;
+    color: rgb(209, 209, 209);
+    margin-top: 10px;
+}
+
+.product-grit-text strong {
+    color: rgb(192, 192, 192);
+    font-weight: 600;
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+}
+
+.product-grit-box2 {
+    background-color: rgb(89, 124, 32);
+}
+
+.product-grit-box3 {
+    background-color: rgb(169, 78, 178);
+}
+
+/* =====================================
+    RESPONSIVE BREAKPOINTS
+===================================== */
+
+/* Tablet (2 columns) */
+@media (max-width: 992px) {
+    .product-grit-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile (1 column) */
+@media (max-width: 576px) {
+    .product-grit-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .product-grit-text strong {
+        font-size: 1.1rem;
+    }
+
+    .product-grit-text a {
+        padding: 5px 12px;
+    }
+}
+
+/*===New-product===*/
+/* Section spacing */
+#new-product {
+    padding: 40px 0;
+    max-width: 1200px;
+    width: 90%;
+    margin: 50px auto;
+}
+
+/* Heading */
+.new-p-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    width: 100%;
+    background-color: aliceblue;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.new-p-heading h3 {
+    font-size: 1.8rem;
+    color: black;
+    font-weight: 800;
+}
+
+/* Filter buttons */
+.new-p-heading ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.new-p-heading li {
+    padding: 20px 20px;
+    border-radius: 4px;
+    margin: 0px 3px;
+    color: rgb(14, 13, 13);
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.new-p-heading ul li:hover,
+.new-p-heading ul li.active {
+    background: #000;
+    color: #fff;
+}
+
+/* Grid Container */
+.new-pro-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Product Box */
+.new-pro-box {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.new-pro-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Image wrapper */
+.new-pro-img {
+    width: 100%;
+    height: 250px;
+    padding: 20px;
+    display: flex;
+    margin: auto;
+    position: relative;
+}
+
+.new-pro-img img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    transition: 0.4s ease;
+}
+
+/* Image zoom */
+.new-pro-box:hover img {
+    transform: scale(1.08);
+}
+
+/* Category label */
+
+.new-pro-img span {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background: #00000000;
+    color: #000000;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.new-pro-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 20px;
+}
+
+.new-pro-text span {
+    color: palevioletred;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+.new-pro-text a {
+    color: grey;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+.new-pro-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-gap: 20px;
+    margin-top: 20px;
+}
+
+/* Shop button */
+.btn-shop {
+    background: #000;
+    padding: 7px 15px;
+    border-radius: 8px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-shop:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}
+
+/* =====================================
+      RESPONSIVE BREAKPOINTS
+===================================== */
+
+/* Laptop (3 columns) */
+@media (max-width: 1200px) {
+    .new-pro-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Tablet (2 columns) */
+@media (max-width: 768px) {
+    .new-pro-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .new-p-heading {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Mobile (1 column) */
+@media (max-width: 480px) {
+    .new-pro-container {
+        grid-template-columns: 1fr;
+    }
+
+    .new-pro-img img {
+        height: 200px;
+    }
+
+    .new-p-heading ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

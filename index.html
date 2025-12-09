@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./youtube.css">
+    <link rel="stylesheet" href="./sttle.css">
+    <link rel="stylesheet" href="./product.css">
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./ss.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <!-- Add this AFTER Bootstrap CSS but BEFORE your custom CSS -->
+
+</head>
+
+<body>
+    </head>
+
+    <body>
+
+     <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">GlowSkin</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav mb-2 mb-lg-0 align-items-center">
+                <li class="nav-item"><a class="nav-link active" href="./index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="./products.html">Shop</a></li>
+                
+                <!-- User Authentication Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="fas fa-user me-1"></i> Account
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown" id="userDropdownMenu">
+                        <!-- Dynamic content will be inserted by JavaScript -->
+                    </ul>
+                </li>
+                
+                <!-- Dark Mode Toggle -->
+                <li class="nav-item">
+                    <button class="dark-mode-toggle simple nav-link" id="darkModeToggle" title="Toggle Dark Mode">
+                        <i class="bi bi-moon-fill"></i>
+                        <span class="toggle-label d-none d-md-inline"> Mode</span>
+                    </button>
+                </li>
+                
+                <!-- Cart Button -->
+                <li class="nav-item">
+                    <button class="cart-btn">
+                        <i class="bi bi-bag" data-bs-target="#offcanvas" data-bs-toggle="offcanvas"></i>
+                        <span class="cart-badge">0</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+        <!--Shop start-->
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvas">
+            <div class="offcanvas-header border-bottom">
+                <h5 class="offcanvas-title"><i class="bi bi-cart4"></i> Your Cart</h5>
+                <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+
+                <div class="cart-item flex-column d-flex justify-content-between align-items-start" id="card-Item">
+
+                </div>
+
+            </div>
+        </div>
+     
+    
+    <!-- Existing cart button -->
+    <button class="cart-btn">
+        <i class="bi bi-bag" data-bs-target="#offcanvas" data-bs-toggle="offcanvas"></i>
+        <span class="cart-badge">0</span>
+    </button>
+        <!--Shop end-->
+
+     <!-- ===========================
+         CAROUSEL
+    ============================ -->
+        <div class="carousel">
+            <div class="list">
+
+                <div class="item"
+                    style="background-image: url(https://framerusercontent.com/images/AjuAa5QRv4oW69wgjPfqUAtGh8.jpg);">
+                    <div class="content">
+                        <div class="title">Skin cares</div>
+                        <div class="name">Innisfree </div>
+                        <div class="des">Experience instant hydration with our premium Innisfree cream. 
+Infused with hyaluronic acid and vitamin E, this formula penetrates deep to 
+plump skin cells and lock in moisture for 24 hours. Your skin deserves this luxury.</div>
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/1f/db/17/1fdb17feaac169c4f827d0451e6be5d6.jpg);">
+                    <div class="content">
+                        <div class="title">Foam</div>
+                        <div class="name">MINIMO</div>
+                       <div class="des">Meet MINIMO – your daily dose of radiance. This lightweight 
+serum brightens, evens tone, and reduces dark spots with natural botanical 
+extracts. Wake up to glowing, photo-ready skin every morning.</div>
+
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/8e/5f/93/8e5f935d8a5aa78c72bae268e107083d.jpg);">
+                    <div class="content">
+                        <div class="title">Foam</div>
+                        <div class="name">JIKIHO</div>
+                        <div class="des">JIKIHO's revolutionary anti-aging technology targets fine 
+lines and wrinkles. With retinol and peptide complex, this cream firms, lifts, 
+and restores elasticity. Turn back the clock, beautifully.</div>
+
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://katesharp.co.uk/wp-content/uploads/2020/06/bath-skincare-product-photography-london-2.jpg);">
+                    <div class="content">
+                        <div class="title">Beauty</div>
+                        <div class="name">LOJI</div>
+                       <div class="des">For sensitive souls: LOJI's calming formula soothes redness 
+and irritation. Fragrance-free and dermatologist-tested, it's your safe haven 
+for stressed skin. Gentle care, powerful results.</div>
+
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/e8/cf/e0/e8cfe0c0f664628aa463c4654363f4ba.jpg);">
+                    <div class="content">
+                        <div class="title">Cream</div>
+                        <div class="name">BIBOBI</div>
+                      <div class="des">BIBOBI's overnight miracle cream works while you dream. 
+Regenerating cells and repairing damage from pollution and stress. 
+Wake up to transformed, renewed skin.</div>
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/a4/3f/38/a43f3883da8d3d5757173880dcbd7ac0.jpg);">
+                    <div class="content">
+                        <div class="title">Cream</div>
+                        <div class="name">DOPIJI</div>
+                       <div class="des">DOPIJI's vitamin C powerhouse brightens and protects. 
+Shield against environmental damage while achieving that coveted glass skin 
+glow. Your daily armor against dullness.</div>
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/fd/24/e4/fd24e40e013301751ef5f567b3063c56.jpg);">
+                    <div class="content">
+                        <div class="title">Makeup</div>
+                        <div class="name">LOCKCY</div>
+                       <div class="des">100% vegan, 100% effective. LOCKCY's plant-based formula 
+nourishes without compromise. Cruelty-free beauty that actually works. 
+Good for your skin, great for the planet.</div>
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/8f/02/19/8f0219bcdf2484b910c7c9bd0a275140.jpg);">
+                    <div class="content">
+                        <div class="title">MakeUp </div>
+                        <div class="name">VEGAN</div>
+                       <div class="des">Flawless coverage that breathes. Our vegan foundation blends 
+seamlessly, lasts all day, and cares for your skin. No chemicals, just 
+clean beauty that performs.</div>
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/df/52/33/df52338a8785160400db3cf8154fb60d.jpg);">
+                    <div class="content">
+                        <div class="title">Lipstick</div>
+                        <div class="name">VEGAN</div>
+                       <div class="des">Kissable, moisturizing, vibrant. Our vegan lipstick delivers 
+rich color without drying. Infused with shea butter and avocado oil for 
+luscious lips that last.</div>
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                          
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/cb/bb/d3/cbbbd3f1b0349188929dc7c326ba70dd.jpg);">
+                    <div class="content">
+                        <div class="title">MakeUp</div>
+                        <div class="name">VEGAN</div>
+                       <div class="des">From bold reds to subtle nudes, find your perfect shade. 
+Long-wearing, transfer-resistant, and nourishing. Because your lips deserve 
+luxury too.</div>
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="item"
+                    style="background-image: url(https://i.pinimg.com/1200x/b7/f5/fe/b7f5fea14499f1eb6914ce094b6a05bf.jpg);">
+                    <div class="content">
+                        <div class="title">Serum</div>
+                        <div class="name">VEGAN</div>
+                       <div class="des">Kissable, moisturizing, vibrant. Our vegan lipstick delivers 
+rich color without drying. Infused with shea butter and avocado oil for 
+luscious lips that last.</div>
+                        <div class="btn">
+                            <button><a class="nav-link" href="./products.html">See More</a></button>
+                           
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="arrows">
+                <button class="prev"><i class="bi bi-arrow-left"></i></button>
+                <button class="next"><i class="bi bi-arrow-right"></i></button>
+            </div>
+
+            <div class="timeRunning"></div>
+        </div>
+
+        <section class="text-center p-5">
+            <h1>Welcome to GlowSkin</h1>
+            <p>Your destination for radiant, healthy skin ✨</p>
+        </section>
+
+        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- SLIDE 1 -->
+                <div class="carousel-item active">
+                    <div class="container">
+                        <div class="row g-4 justify-content-center">
+
+                            <div class="col-lg-3 col-md-6 col-12">
+                                <div class="card">
+                                    <img src="./Skincare/claymask1.png" class="card-img-top" alt="La Mer Lipstick">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Green Tea Detox Clay Mask</h5>
+                                        <p class="card-text">This clay mask purifies your skin and gives you a fresh, healthy .</p>
+                                        <a href="./products.html" class="btn btn-shop">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-lg-3 d-none d-lg-block">
+                                <div class="card">
+                                    <img src="./Skincare/claymask2.png" class="card-img-top" alt="La Mer Lipstick">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Rice Mask</h5>
+                                        <p class="card-text">Brightens and restores the skin's natural glow and translucence.</p>
+                                        <a href="./products.html" class="btn btn-shop">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 d-none d-lg-block">
+                                <div class="card">
+                                    <img src="./Skincare/claymask8.png" class="card-img-top" alt="Vespa Product">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Rose Hyaluronic Wash</h5>
+                                        <p class="card-text">Blend of natural clays, like Kaolin and Bentonite, works to absorb excess oil.</p>
+                                        <a href="./products.html" class="btn btn-shop">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 d-none d-lg-block">
+                                <div class="card">
+                                    <img src="./Skincare/claymask4.png" class="card-img-top" alt="Vespa Product">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Wash-off clay mask</h5>
+                                        <p class="card-text">These natural clays absorb excess oil, sebum, and impurities from the pores.</p>
+                                        <a href="./products.html" class="btn btn-shop">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div class="carousel-item">
+                    <div class="container">
+                        <div class="row g-4 justify-content-center">
+                            <div class="col-lg-3 col-md-6 col-12">
+                                <div class="card">
+                                    <img src="./Skincare/cream1.png" class="card-img-top" alt="Airbus A380">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Goodal Care Cream</h5>
+                                        <p class="card-text">Contains vitamin C derivatives that are less irritating.
+                                                            </p>
+                                        <a href="./products.html" class="btn btn-shop">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 d-none d-lg-block">
+                                <div class="card">
+                                    <img src="./Skincare/cream2.png" class="card-img-top" alt="Virtue Shampoo">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Medicube Collagen Cream</h5>
+                                        <p class="card-text">Suitable for most skin types, especially dry, normal, and mature skin</p>
+                                        <a href="./products.html" class="btn btn-shop">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 d-none d-lg-block">
+                                <div class="card">
+                                    <img src="./Skincare/cream3.png" class="card-img-top" alt="Vespa Product">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Torriden Balanceful Cream </h5>
+                                        <p class="card-text">Helps improve fine lines, skin firmness, and overall suppleness</p>
+                                        <a href="./products.html" class="btn btn-shop">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 d-none d-lg-block">
+                                <div class="card">
+                                    <img src="./Skincare/cream8.png" class="card-img-top" alt="Virtue Conditioner">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Lancôme Hydra Zen Cream</h5>
+                                        <p class="card-text">Helps improve softness, smoothness, and overall comfort of the skin</p>
+                                        <a href="./products.html" class="btn btn-shop">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+
+
+            <!--==product-grit3-->
+            <section class="product-grit-3">
+                <!--===box1-->
+                <div class="product-grit-box product-grit-box1">
+                    <!--img-->
+                    <img src="./Skincare/cushion1.png">
+                    <!--text-->
+                    <div class="product-grit-text">
+                        <strong>Natural Green Lotion</strong>
+                        <span>Skin Care Product</span>
+                        <a href="./products.html">Shop Now</a>
+                    </div>
+                </div>
+                <!--===box2-->
+                <div class="product-grit-box product-grit-box2">
+                    <!--img-->
+                    <img src="./Skincare/eyecolor1.png">
+                    <!--text-->
+                    <div class="product-grit-text">
+                        <strong>Natural Green Lotion</strong>
+                        <span>Skin Care Product</span>
+                        <a href="./products.html">Shop Now</a>
+                    </div>
+                </div>
+                <!--===box3-->
+                <div class="product-grit-box product-grit-box3">
+                    <!--img-->
+                    <img src="./Skincare/cream7.png">
+                    <!--text-->
+                    <div class="product-grit-text">
+                        <strong>Natural Green Lotion</strong>
+                        <span>Skin Care Product</span>
+                        <a href="./products.html">Shop Now</a>
+                    </div>
+                </div>
+            </section><!--Grid end-->
+        </div>
+        <!-- New Product-->
+        <section id="new-product">
+            <div class="new-p-heading">
+                <!--Heading-->
+                <h3>New Product</h3>
+                <!--filter-->
+                <ul>
+                    <li class="active" data-filter="all">All</li>
+                    <li data-filter="skin">Skin</li>
+                    <li data-filter="makeup">Make Up</li>
+                    <li data-filter="lipstick">lipstick</li>
+                </ul>
+            </div>
+            <!--container-->
+            <div class="new-pro-container">
+                <div class="new-pro-box  lipstick">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/lipstick1.png" alt="">
+                        <span>lipstick</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="shop btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+                <div class="new-pro-box skin">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/mask1.png" alt="">
+                        <span>Skin Care</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+                <div class="new-pro-box skin">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/foam4.png" alt="">
+                        <span>Skin Care</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+                <div class="new-pro-box skin">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/serum2.png" alt="">
+                        <span>Skin Care</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+                <div class="new-pro-box skin">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/suncream2.png" alt="">
+                        <span>Skin Care</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+
+                    </div>
+                </div>
+                <div class="new-pro-box makeup">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/toner7.png" alt="">
+                        <span>makeup</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+                <div class="new-pro-box makeup">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/eyecolor6.png" alt="">
+                        <span>makeup</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+                <div class="new-pro-box makeup">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/maskara2.png" alt="">
+                        <span>makeup</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+                <div class="new-pro-box lipstick">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/lipstick7.png" alt="">
+                        <span>lipstick</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+                <div class="new-pro-box lipstick">
+                    <a href="#" class="new-pro-img">
+                        <img src="./Skincare/lipstick4.png" alt="">
+                        <span>lipstick</span>
+                    </a>
+                    <div class="new-pro-text">
+                        <a href="#" class="new-pro-title">
+                            For women
+                        </a>
+                        <span>20$</span>
+                        <a href="./products.html" class="btn btn-shop text-light">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+   <footer>
+    <div class="footer-content">
+        
+        <!-- ============ MAP SECTION ============ -->
+        <div class="footer-section">
+            <h3>📍 Our Location</h3>
+            <div id="footer-map" style="height: 180px; width: 100%; border-radius: 8px; margin-bottom: 10px;"></div>
+
+            <p style="font-size: 14px; line-height: 1.4;">
+                <strong>Psar Orussey Market</strong><br>
+                Street 182, Phnom Penh, Cambodia<br>
+                ⏰ 9AM - 9PM Daily<br>
+                📞 (855) 123-4567
+            </p>
+
+            <div class="store-actions mt-2">
+                <button onclick="getDirections()" class="btn btn-sm btn-outline-light">
+                    <i class="bi bi-geo-alt"></i> Directions
+                </button>
+                <button onclick="callStore()" class="btn btn-sm btn-outline-light ms-2">
+                    <i class="bi bi-telephone"></i> Call
+                </button>
+            </div>
+        </div>
+
+        <!-- ============ ABOUT SECTION ============ -->
+        <div class="footer-section">
+            <h3>About Glow Skincare</h3>
+            <p>We're dedicated to bringing you the finest natural skincare products that nourish, protect, and
+                reveal your skin's natural radiance.</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-telegram"></i></a>
+            </div>
+        </div>
+
+        <!-- ============ QUICK LINKS ============ -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Shop All Products</a></li>
+                <li><a href="#">Skin Quiz</a></li>
+                <li><a href="#">Ingredients</a></li>
+                <li><a href="#">Routine Builder</a></li>
+                <li><a href="#">Reviews</a></li>
+            </ul>
+        </div>
+
+        <!-- ============ CUSTOMER CARE ============ -->
+        <div class="footer-section">
+            <h3>Customer Care</h3>
+            <ul>
+                <li><a href="./test.html">About Us</a></li>
+                <li><a href="#">Shipping & Returns</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="./terms.html">Terms And Condition</a></li>
+                <li><a href="./Privacy.html">Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <!-- ============ NEWSLETTER ============ -->
+        <div class="footer-section">
+            <h3>Newsletter</h3>
+            <p>Subscribe for exclusive offers, skincare tips, and new product launches.</p>
+            <div class="newsletter">
+                <input type="email" placeholder="Your email address" aria-label="Email address">
+                <button type="submit">Subscribe</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+        <p>&copy; 2025 Glow Skincare. All rights reserved. | Cruelty-Free & Vegan</p>
+    </div>
+</footer>
+
+
+    
+        <script src="./Jquery/jquery-3.7.1.js"></script>
+        <script src="./products.js"></script>
+        <script src="./ss.js"></script>
+        <script src="./sr.html"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script>
+            var selector = '.new-p-heading li';
+            $(selector).on('click', function () {
+                $(selector).removeClass('active')
+                $(this).addClass('active')
+            });
+            $(document).ready(function () {
+                $('.new-p-heading li').click(function () {
+                    const value = $(this).attr('data-filter');
+                    if (value == 'all') {
+                        $('.new-pro-box').show('1000');
+                    }
+                    else {
+                        $('.new-pro-box').not('.' + value).hide('1000');
+                        $('.new-pro-box').filter('.' + value).show('1000');
+                    }
+                });
+            });
+        </script>
+       <script src="footer-map.js"></script>
+       <script src="dark-mode.js"></script>
+    </body>
+
+</html>

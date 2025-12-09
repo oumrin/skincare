@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <title>Responsive Team Section</title>
+   <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  
+  <style>
+    body {
+      background: #f3f3f7;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .left-card {
+      background: linear-gradient(180deg, #5328d4, #0e65d9);
+      color: #fff;
+      padding: 40px 20px;
+      border-radius: 15px;
+      text-align: center;
+    }
+
+    .glow-wrapper {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      margin: auto;
+      padding: 6px;
+      background: conic-gradient(#ffffff, #86e3ff, #7ca6ff, #ffffff);
+      animation: rotate 3.5s linear infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    } */
+
+    .glow-wrapper img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid white;
+    }
+
+    .team-card {
+      background: linear-gradient(90deg, #4a21c9, #1984d7);
+      color: #fff;
+      border-radius: 15px;
+      padding: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .team-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .team-card img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+    }
+
+    .title {
+      font-size: 40px;
+      font-weight: bold;
+      background: linear-gradient(90deg, #5328d4, #0e65d9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+      :root {
+            --primary-color: #4e73df;
+            --secondary-color: #6c757d;
+            --light-bg: #f8f9fc;
+            --dark-text: #5a5c69;
+            --border-color: #e3e6f0;
+            --privacy-color: #1cc88a;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: linear-gradient(to right, var(--privacy-color), #17a673);
+            color: white;
+            padding: 60px 0 40px;
+            margin-bottom: 40px;
+            width: 100%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        
+        .container-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .content-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+            padding: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .section-title {
+            color: var(--privacy-color);
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border-color);
+        }
+        
+        .section-content {
+            margin-bottom: 30px;
+        }
+        
+        .section-content h5 {
+            color: var(--dark-text);
+            font-weight: 600;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        
+        .section-content p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .section-content ul, .section-content ol {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .section-content li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .privacy-box {
+            background-color: #e8f7f1;
+            border-left: 4px solid var(--privacy-color);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .privacy-box p {
+            margin-bottom: 0;
+            font-style: italic;
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+        
+        .data-table th, .data-table td {
+            padding: 12px 15px;
+            border: 1px solid var(--border-color);
+            text-align: left;
+        }
+        
+        .data-table th {
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            font-weight: 600;
+        }
+        
+        .data-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .btn-back {
+            background-color: var(--privacy-color);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+        }
+        
+        .btn-back:hover {
+            background-color: #17a673;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .footer {
+            background-color: #2e3a59;
+            color: white;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+        
+        .footer a {
+            color: #b3c1ff;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+        
+        .last-updated {
+            font-size: 0.9rem;
+            color: #a0a6c2;
+            font-style: italic;
+            margin-top: 20px;
+        }
+        
+        .privacy-icon {
+            background-color: var(--privacy-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-right: 15px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 0 30px;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .content-card {
+                padding: 25px;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .data-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .header {
+                padding: 30px 0 25px;
+                text-align: center;
+            }
+            
+            .content-card {
+                padding: 20px;
+            }
+            
+            .section-title {
+                font-size: 1.3rem;
+            }
+            
+            .privacy-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 20px;
+                margin-right: 10px;
+            }
+        }
+  </style>
+</head>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="privacy-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <div>
+                            <h1>About US</h1>
+                            <p>At GlowSkin, we believe that skincare should be simple, effective, and accessible. Our products are carefully selected and tested to ensure the highest quality, giving your skin the care it deserves.
+                              We focus on clean ingredients, honest results, and a shopping experience that feels effortless. Your skin is our priority, and we are here to help you glow every day.</p>
+                            <div class="last-updated">Last updated: October 15, 2023</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<body class="container py-5">
+
+  <div class="row g-4">
+
+    <div class="col-lg-4">
+      <div class="left-card">
+
+        <h2 class="mb-4">Profile</h2>
+
+        <div class="glow-wrapper mb-3">
+          <img id="left-image" src="https://i.pinimg.com/736x/a7/35/1c/a7351c3af473e41a390bbc0a40009145.jpg">
+        </div>
+
+        <h3 id="left-name">Name</h3>
+        <p id="left-role">Major..................</p>
+
+        <hr class="border-light my-3">
+
+        <p id="left-phone">📞 +000 0000 000 000</p>
+        <p id="left-web">🌐 www.loremipsum.com</p>
+        <p id="left-email">✉ loremipsum@email.com</p>
+
+      </div>
+    </div>
+
+
+    <div class="col-lg-8">
+      <h1 class="title mb-4">Our Team</h1>
+      <div class="row g-3">
+
+        <div class="col-md-12">
+          <div class="team-card d-flex align-items-center p-4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhjW6GIHp27dvO8hnV7l_bxm5Pkgm5m_pbvg&s">
+            <div class="ms-3">
+              <h4>Seun Sreynoch</h4>
+              <p class="mb-1">Full-Stack Developer</p>
+              <small>I am currently a second-year, first-semeser student at SETEC Institute.</small>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-12">
+          <div class="team-card d-flex align-items-center p-4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5iLMrCtM6iEGSwL5gNoN6gOIiTGLn_7Vyzw&s">
+            <div class="ms-3">
+              <h4>Chhayhour Ly</h4>
+              <p class="mb-1">Cyber Security</p>
+              <small>I am currently a second-year, first-semeser student at Paragon University.</small>
+            </div>
+          </div>
+        </div>
+      
+        <div class="col-md-12">
+          <div class="team-card d-flex align-items-center p-4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZWis6hiocluO2NvttDjHAdSdQl-no9rmqdg&s">
+            <div class="ms-3">
+              <h4>Oumrin</h4>
+              <p class="mb-1">Full-Stack Developer</p>
+              <small>I am currently a second-year, first-semeser student at Royal University of Phnom Phen.</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+   <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Quick Links</h5>
+                            <ul class="footer-links">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="terms.html">Terms & Conditions</a></li>
+                                <li><a href="privacy.html">Privacy Policy</a></li>
+                                <li><a href="#">Cookie Policy</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Your Privacy</h5>
+                            <p>© 2023 Your Company Name. All rights reserved.</p>
+                            <p>We are committed to protecting your personal information and your right to privacy.</p>
+                        </div>
+                    </div>
+                    <div class="text-center mt-4">
+                        <p class="last-updated">Privacy Policy version 3.2 - Effective October 15, 2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const teamMembers = [
+      {
+         name: "Seun Sreynoch",
+        role: "Full-Stack Developer",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhjW6GIHp27dvO8hnV7l_bxm5Pkgm5m_pbvg&s",
+        phone: "+088 35 98 457",
+        website: "Seun Srey Noch",
+        email: "seunnoch152@gmail.com"
+       
+      },
+      {
+          name: "Chhayhour Ly",
+        role: "Cyber Security",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5iLMrCtM6iEGSwL5gNoN6gOIiTGLn_7Vyzw&s",
+        phone: "+014 772 455",
+        website: "Chhayhour Ly",
+        email: "hour@email.com"
+      },
+      {
+         name: "Oumrin",
+        role: "Full-Stack Developer",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZWis6hiocluO2NvttDjHAdSdQl-no9rmqdg&s",
+        phone: "+071 390 2268",
+        website: "oumrin",
+        email: "oumrin@email.com"
+       
+      }
+    ];
+
+    const leftImg = document.getElementById("left-image");
+    const leftName = document.getElementById("left-name");
+    const leftRole = document.getElementById("left-role");
+    const leftPhone = document.getElementById("left-phone");
+    const leftWeb = document.getElementById("left-web");
+    const leftEmail = document.getElementById("left-email");
+
+    const cards = document.querySelectorAll(".team-card");
+
+    cards.forEach((card, index) => {
+      card.addEventListener("click", () => {
+        const m = teamMembers[index];
+
+        leftImg.src = m.img;
+        leftName.textContent = m.name;
+        leftRole.textContent = m.role;
+        leftPhone.innerHTML = `📞 ${m.phone}`;
+        leftWeb.innerHTML = `🌐 ${m.website}`;
+        leftEmail.innerHTML = `✉ ${m.email}`;
+      });
+    });
+  </script>
+
+</body>
+</html>

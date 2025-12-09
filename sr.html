@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+const addBtn = document.querySelector(".add-btn");
+const cartBadge = document.querySelector(".cart-badge");
+const offcanvasBody = document.getElementById("card-item");
+const qtyInput = document.querySelector(".qty-box input");
+const productName = document.querySelector(".right h1").innerText;
+const productPrice = document.querySelector(".price .new").innerText;
+
+let cartItems = []; // Array to store products
+
+addBtn.addEventListener("click", () => {
+    const qty = parseInt(qtyInput.value);
+
+    // Check if product is already in cart
+    const existingItemIndex = cartItems.findIndex(item => item.name === productName);
+
+    if(existingItemIndex >= 0){
+        cartItems[existingItemIndex].quantity += qty;
+    } else {
+        cartItems.push({
+            name: productName,
+            price: productPrice,
+            quantity: qty
+        });
+    }
+
+    // Update badge count
+    const totalQty = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+    cartBadge.innerText = totalQty;
+
+    // Update offcanvas
+    renderCart();
+});
+
+// Function to render cart items in offcanvas
+function renderCart(){
+    if(cartItems.length === 0){
+        offcanvasBody.innerHTML = `
+            <div>
+                <i class="bi bi-cart-x fs-4" style="margin-left: 50px;"></i>
+                <p class="text-center">Your Cart is Empty</p>
+            </div>
+        `;
+        return;
+    }
+
+    // Build cart items HTML
+    let cartHTML = '';
+    cartItems.forEach(item => {
+        cartHTML += `
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <div>
+                    <p class="mb-0"><strong>${item.name}</strong></p>
+                    <p class="mb-0">${item.price} x ${item.quantity}</p>
+                </div>
+            </div>
+        `;
+    });
+
+    offcanvasBody.innerHTML = cartHTML;
+}
+</script>
+</html>

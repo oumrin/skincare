@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4e73df;
+            --secondary-color: #6c757d;
+            --light-bg: #f8f9fc;
+            --dark-text: #5a5c69;
+            --border-color: #e3e6f0;
+            --privacy-color: #1cc88a;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: linear-gradient(to right, var(--privacy-color), #17a673);
+            color: white;
+            padding: 60px 0 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        
+        .container-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .content-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+            padding: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .section-title {
+            color: var(--privacy-color);
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border-color);
+        }
+        
+        .section-content {
+            margin-bottom: 30px;
+        }
+        
+        .section-content h5 {
+            color: var(--dark-text);
+            font-weight: 600;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        
+        .section-content p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .section-content ul, .section-content ol {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .section-content li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .privacy-box {
+            background-color: #e8f7f1;
+            border-left: 4px solid var(--privacy-color);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .privacy-box p {
+            margin-bottom: 0;
+            font-style: italic;
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+        
+        .data-table th, .data-table td {
+            padding: 12px 15px;
+            border: 1px solid var(--border-color);
+            text-align: left;
+        }
+        
+        .data-table th {
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            font-weight: 600;
+        }
+        
+        .data-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .btn-back {
+            background-color: var(--privacy-color);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+        }
+        
+        .btn-back:hover {
+            background-color: #17a673;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .footer {
+            background-color: #2e3a59;
+            color: white;
+            padding: 40px 0;
+            margin-top: 60px;
+        }
+        
+        .footer a {
+            color: #b3c1ff;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+        
+        .last-updated {
+            font-size: 0.9rem;
+            color: #a0a6c2;
+            font-style: italic;
+            margin-top: 20px;
+        }
+        
+        .privacy-icon {
+            background-color: var(--privacy-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-right: 15px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 0 30px;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .content-card {
+                padding: 25px;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .data-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .header {
+                padding: 30px 0 25px;
+                text-align: center;
+            }
+            
+            .content-card {
+                padding: 20px;
+            }
+            
+            .section-title {
+                font-size: 1.3rem;
+            }
+            
+            .privacy-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 20px;
+                margin-right: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="privacy-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <div>
+                            <h1>Privacy Policy</h1>
+                            <p>Your privacy is important to us. This policy explains how we collect, use, and protect your personal information.</p>
+                            <div class="last-updated">Last updated: October 15, 2023</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container-content">
+        <div class="content-card">
+            <div class="section-content">
+                <h2 class="section-title">1. Introduction</h2>
+                <p>This Privacy Policy describes how we collect, use, and share your personal information when you use our website and services. By using our services, you agree to the collection and use of information in accordance with this policy.</p>
+                
+                <div class="privacy-box">
+                    <p><i class="fas fa-shield-alt me-2"></i> <strong>Our Commitment:</strong> We are committed to protecting your privacy and ensuring that your personal information is handled in a safe and responsible manner.</p>
+                </div>
+            </div>
+            
+            <div class="section-content">
+                <h2 class="section-title">2. Information We Collect</h2>
+                <p>We collect several different types of information for various purposes to provide and improve our service to you.</p>
+                
+                <h5>2.1 Personal Information</h5>
+                <p>While using our service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you, including:</p>
+                <ul>
+                    <li>Name and contact information (email address, phone number)</li>
+                    <li>Account credentials (username and password)</li>
+                    <li>Profile information (profile picture, bio)</li>
+                    <li>Payment information (credit card details, billing address)</li>
+                    <li>Communication preferences</li>
+                </ul>
+                
+                <h5>2.2 Usage Data</h5>
+                <p>We may also collect information on how the service is accessed and used ("Usage Data"). This Usage Data may include information such as your computer's Internet Protocol address (IP address), browser type, browser version, the pages of our service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers, and other diagnostic data.</p>
+            </div>
+            
+            <div class="section-content">
+                <h2 class="section-title">3. How We Use Your Information</h2>
+                <p>We use the collected data for various purposes:</p>
+                
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Purpose</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>To provide and maintain our service</td>
+                            <td>To create and manage your account, authenticate users, and provide customer support</td>
+                        </tr>
+                        <tr>
+                            <td>To notify you about changes</td>
+                            <td>To inform you about updates to our service, terms, or policies</td>
+                        </tr>
+                        <tr>
+                            <td>To allow you to participate in interactive features</td>
+                            <td>When you choose to do so, we enable interactive features of our service</td>
+                        </tr>
+                        <tr>
+                            <td>To provide customer support</td>
+                            <td>To respond to your inquiries and solve any problems you might encounter</td>
+                        </tr>
+                        <tr>
+                            <td>To gather analysis or valuable information</td>
+                            <td>To improve our service and develop new features</td>
+                        </tr>
+                        <tr>
+                            <td>To monitor the usage of our service</td>
+                            <td>To detect, prevent, and address technical issues or security breaches</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="section-content">
+                <h2 class="section-title">4. Cookies and Tracking Technologies</h2>
+                <p>We use cookies and similar tracking technologies to track the activity on our service and hold certain information. Cookies are files with small amount of data which may include an anonymous unique identifier.</p>
+                
+                <h5>4.1 Types of Cookies We Use</h5>
+                <ul>
+                    <li><strong>Essential Cookies:</strong> Necessary for the website to function properly</li>
+                    <li><strong>Performance Cookies:</strong> Help us understand how visitors interact with our website</li>
+                    <li><strong>Functionality Cookies:</strong> Allow the website to remember choices you make</li>
+                    <li><strong>Targeting Cookies:</strong> Used to deliver ads relevant to you</li>
+                </ul>
+                
+                <h5>4.2 Managing Cookies</h5>
+                <p>You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of our service.</p>
+            </div>
+            
+            <div class="section-content">
+                <h2 class="section-title">5. Data Sharing and Disclosure</h2>
+                <p>We may share your personal information in the following situations:</p>
+                
+                <h5>5.1 With Service Providers</h5>
+                <p>We may share your personal information with service providers to monitor and analyze the use of our service, to process payments, or for customer support.</p>
+                
+                <h5>5.2 For Business Transfers</h5>
+                <p>We may share or transfer your personal information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.</p>
+                
+                <h5>5.3 With Your Consent</h5>
+                <p>We may disclose your personal information for any other purpose with your consent.</p>
+                
+                <h5>5.4 For Legal Requirements</h5>
+                <p>We may disclose your personal information where required to do so by law or in response to valid requests by public authorities (e.g., a court or a government agency).</p>
+            </div>
+            
+            <div class="section-content">
+                <h2 class="section-title">6. Data Security</h2>
+                <p>The security of your data is important to us. We use commercially acceptable means to protect your personal information, but remember that no method of transmission over the Internet or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee its absolute security.</p>
+                
+                <div class="privacy-box">
+                    <p><i class="fas fa-lock me-2"></i> <strong>Security Measures:</strong> We implement appropriate technical and organizational security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+                </div>
+            </div>
+            
+            <div class="section-content">
+                <h2 class="section-title">7. Your Data Protection Rights</h2>
+                <p>Depending on your location, you may have certain rights regarding your personal information:</p>
+                <ul>
+                    <li><strong>The right to access:</strong> You have the right to request copies of your personal data.</li>
+                    <li><strong>The right to rectification:</strong> You have the right to request correction of any information you believe is inaccurate.</li>
+                    <li><strong>The right to erasure:</strong> You have the right to request that we erase your personal data, under certain conditions.</li>
+                    <li><strong>The right to restrict processing:</strong> You have the right to request that we restrict the processing of your personal data, under certain conditions.</li>
+                    <li><strong>The right to data portability:</strong> You have the right to request that we transfer the data that we have collected to another organization, or directly to you, under certain conditions.</li>
+                </ul>
+                <p>If you make a request, we have one month to respond to you. If you would like to exercise any of these rights, please contact us using the information provided in Section 9.</p>
+            </div>
+            
+            <div class="section-content">
+                <h2 class="section-title">8. Children's Privacy</h2>
+                <p>Our service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If you are a parent or guardian and you are aware that your child has provided us with personal data, please contact us. If we become aware that we have collected personal data from anyone under the age of 13 without verification of parental consent, we take steps to remove that information from our servers.</p>
+            </div>
+            
+            <div class="section-content">
+                <h2 class="section-title">9. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us:</p>
+                <ul>
+                    <li><strong>Email:</strong> privacy@yourcompany.com</li>
+                    <li><strong>Phone:</strong> +1 (555) 987-6543</li>
+                    <li><strong>Address:</strong> 123 Business Street, Suite 100, City, State 12345</li>
+                    <li><strong>Data Protection Officer:</strong> dpo@yourcompany.com</li>
+                </ul>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="index.html" class="btn btn-back"><i class="fas fa-arrow-left me-2"></i> Back to Login</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Quick Links</h5>
+                            <ul class="footer-links">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="terms.html">Terms & Conditions</a></li>
+                                <li><a href="privacy.html">Privacy Policy</a></li>
+                                <li><a href="#">Cookie Policy</a></li>
+                                <li><a href="./test.html">About Us</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Your Privacy</h5>
+                            <p>© 2023 Your Company Name. All rights reserved.</p>
+                            <p>We are committed to protecting your personal information and your right to privacy.</p>
+                        </div>
+                    </div>
+                    <div class="text-center mt-4">
+                        <p class="last-updated">Privacy Policy version 3.2 - Effective October 15, 2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
